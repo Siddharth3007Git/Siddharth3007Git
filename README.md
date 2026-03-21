@@ -1,23 +1,23 @@
 <h1 align="center">Hi 👋, I'm Siddharth Jagadale</h1>
 
 <h3 align="center">
-🚀 IT Engineering Student | Web Developer | AI/ML Enthusiast
+🤖 AI/ML Enthusiast | Deep Learning Explorer | Gen AI Learner
 </h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&size=25&center=true&vCenter=true&width=600&lines=Web+Developer;AI%2FML+Enthusiast;Open+Source+Learner;Building+Real+World+Projects🚀" />
+<img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&size=25&center=true&vCenter=true&width=700&lines=AI%2FML+Enthusiast;Deep+Learning+Explorer;Generative+AI+Learner;Building+Intelligent+Systems🚀" />
 </p>
 
 ---
 
 ## 💫 About Me
-👨‍💻 Passionate about **Web Development & Artificial Intelligence**  
-🔭 Currently building: **Real-world projects**  
-🌱 Learning: **AI/ML + Backend Development**  
-👯 Open to collaborate on: **Open Source Projects**  
-🤝 Exploring: **Advanced AI & Scalable Systems**  
-💬 Ask me about: **HTML, CSS, Python, Git**  
-⚡ Fun fact: *I turn ideas into real projects 🚀*
+👨‍💻 Passionate about **Artificial Intelligence & Machine Learning**  
+🔭 Currently building: **AI-based real-world projects**  
+🌱 Learning: **Deep Learning, Generative AI & Advanced ML**  
+👯 Open to collaborate on: **AI/ML & Gen AI Projects**  
+🤝 Exploring: **Neural Networks & Intelligent Systems**  
+💬 Ask me about: **Python, AI/ML Basics, Data Analysis**  
+⚡ Fun fact: *I love building intelligent systems that solve real problems 🤖*
 
 ---
 
@@ -32,17 +32,26 @@
 
 ---
 
-## 💻 Tech Stack
+## 🤖 AI / ML Tech Stack
 <p align="center">
-<img src="https://skillicons.dev/icons?i=js,python,java,html,css,bootstrap,mysql,git" />
+<img src="https://skillicons.dev/icons?i=python" />
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Machine Learning-102230?style=for-the-badge&logo=ai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Deep Learning-0A0A0A?style=for-the-badge&logo=deepmind&logoColor=white"/>
+<img src="https://img.shields.io/badge/Generative AI-4B0082?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Data Analysis-1E90FF?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 </p>
 
 ---
 
 ## 🚀 Featured Project
 ### 🚗 AutoVal – AI Car Price Prediction System
-✨ Machine Learning project to predict car resale prices  
-⚙️ Built using Python, Pandas, NumPy & Streamlit  
+✨ Machine Learning model to predict car resale prices  
+⚙️ Built using Python, Pandas, NumPy & ML algorithms  
 📊 Includes preprocessing, feature engineering & model training  
 🇮🇳 Focused on Indian market dataset  
 
@@ -61,9 +70,9 @@
 ---
 
 ## 🧠 Currently Learning
-✔️ Artificial Intelligence & Machine Learning  
-✔️ Backend Development  
-✔️ Data Structures & Algorithms  
+✔️ Machine Learning Algorithms  
+✔️ Deep Learning (Neural Networks)  
+✔️ Generative AI (LLMs, AI Tools)  
 
 ---
 
@@ -76,5 +85,5 @@
 
 ## 💡 Quote
 <p align="center">
-<b>"Consistency beats talent when talent doesn't work hard."</b>
+<b>"AI is not the future — it's the present, and I'm building it."</b>
 </p>
